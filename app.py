@@ -468,7 +468,7 @@ remediation_rate = (
     if total_findings else 0
 )
 
-k1, k2, k3, k4, k5 = st.columns(5, gap="small")
+k1, k2, k3, k4, k5 = st.columns([1, 1, 1, 1, 1.5], gap="small")
 
 with k1:
     with st.container(border=True):
