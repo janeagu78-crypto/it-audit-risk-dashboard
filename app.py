@@ -468,7 +468,7 @@ remediation_rate = (
     if total_findings else 0
 )
 
-k1, k2, k3, k4, k5 = st.columns([1, 1, 1, 1, 1.5], gap="small")
+k1, k2, k3, k4, k5 = st.columns(5, gap="small")
 
 with k1:
     with st.container(border=True):
@@ -1156,6 +1156,19 @@ st.markdown(
     .findings-table tr:hover td {
         background-color: #493B68;
     }
+    /* KPI card text adjustments */
+div[data-testid="stMetricLabel"] p {
+    font-size: 0.75rem !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+}
+
+div[data-testid="stMetricValue"] {
+    font-size: 1.25rem !important;
+    white-space: nowrap !important;
+    overflow: visible !important;
+}
     </style>
     """,
     unsafe_allow_html=True
