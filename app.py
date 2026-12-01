@@ -42,24 +42,33 @@ section.main > div.block-container {
     }
 
     div[data-testid="stMetric"] {
-        background-color: #29243A;
-        border: 1.5px solid #9166F2;
-        padding: 18px;
-        border-radius: 12px;
-    }
+    background-color: #29243A;
+    border: 1.5px solid #9166F2;
+    padding: 10px 6px;
+    border-radius: 12px;
+    min-width: 0;
+}
 
-    div[data-testid="stMetricLabel"] {
-        color: #B9A8E8;
-    }
+div[data-testid="stMetricLabel"] {
+    color: #B9A8E8;
+    font-size: 0.75rem !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+}
 
-    div[data-testid="stMetricValue"] {
-        color: #FFFFFF;
-    }
+div[data-testid="stMetricLabel"] p {
+    font-size: 0.75rem !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+}
 
-    .section-note {
-        color: #B9A8E8;
-        font-size: 14px;
-    }
+div[data-testid="stMetricValue"] {
+    color: #FFFFFF;
+    font-size: 1.25rem !important;
+    white-space: nowrap !important;
+}
 
     .insight-card {
         background-color: #29243A;
